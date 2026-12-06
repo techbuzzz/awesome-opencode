@@ -345,6 +345,7 @@ Model Context Protocol servers extend OpenCode with external tools and services.
 | **[Composio](https://composio.dev/mcp)** | 1000+ app integrations via single MCP gateway | Remote |
 | **[LiteLLM](https://github.com/BerriAI/litellm)** | Proxy for 143+ LLM providers | `npx -y opencode-litellm` |
 | **[Ejentum](https://github.com/awesome-opencode/awesome-opencode)** | Reasoning, code, anti-deception, and memory tools | - |
+| **[Kling AI](https://github.com/klingai-tech/claude-plugin)** | Official OAuth 2.1 remote MCP server (`https://kling.ai/mcp/plugin`) for AI video, image, storyboard, and motion generation | Remote |
 
 ---
 
