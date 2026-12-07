@@ -200,6 +200,7 @@ Skills are reusable `SKILL.md` instruction packages that teach OpenCode how to h
 | **[root-cause-tracing](https://github.com/Prat011/awesome-llm-skills)** | Trace back execution errors to original triggers |
 | **[Skill Creator](https://github.com/composiohq/awesome-claude-skills)** | Guidance for creating effective skills from scratch |
 | **[Composio](https://github.com/composiohq/awesome-claude-skills)** | 1000+ SaaS integrations: GitHub, Linear, Slack, Stripe | `npx skills add composiohq/skills` |
+| **[code-motion-engine](https://github.com/caioalmeidasilvagamer-dev/code-motion-lite)** | Local WebGL2 motion-graphics & 3D video engine via Node 22+, Chrome CDP & FFmpeg (`npx skills add caioalmeidasilvagamer-dev/code-motion-lite`) |
 
 ---
 
