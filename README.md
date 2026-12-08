@@ -199,6 +199,7 @@ Skills are reusable `SKILL.md` instruction packages that teach OpenCode how to h
 | **[using-git-worktrees](https://github.com/composiohq/awesome-claude-skills)** | Isolated git worktrees for parallel development |
 | **[root-cause-tracing](https://github.com/Prat011/awesome-llm-skills)** | Trace back execution errors to original triggers |
 | **[Skill Creator](https://github.com/composiohq/awesome-claude-skills)** | Guidance for creating effective skills from scratch |
+| **[IMBA Wallet Agent Skill](https://github.com/IMBAwallet/agent-mcp)** | Prepaid agent commerce skill & MCP servers (virtual Visa/Mastercard cards, 150+ country eSIMs, 20,000+ gift cards, zero crypto-withdrawal endpoints; `npx skills add IMBAwallet/agent-mcp --skill imba-agent`) |
 | **[Composio](https://github.com/composiohq/awesome-claude-skills)** | 1000+ SaaS integrations: GitHub, Linear, Slack, Stripe | `npx skills add composiohq/skills` |
 
 ---
