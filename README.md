@@ -219,6 +219,7 @@ Plugins are JavaScript/TypeScript modules that hook into OpenCode runtime events
 | **[hiai-opencode](https://github.com/awesome-opencode/awesome-opencode)** | Canonical 12-agent model with bundled skills, MCP, LSP | ⭐ |
 | **[Background Agents](https://github.com/awesome-opencode/awesome-opencode)** | Async agent delegation for background tasks | ⭐ |
 | **[Subagent Reporter](https://github.com/awesome-opencode/awesome-opencode)** | See exactly what your subagents are doing | ⭐ |
+| **[Model Orchestrator](https://github.com/yuseferi/opencode-model-orchestrator)** | Keep your main model in OpenCode V2 and route routine subagent work to lower-cost models, with tool guards and savings estimates in the HUD | ⭐ |
 
 ### Memory & Context
 
