@@ -893,6 +893,7 @@ Apply a theme in `tui.json` (same directory as `opencode.jsonc`):
 |----------|-------------|
 | **[OpenCode Discord](https://discord.gg/opencode)** | Main community server |
 | **[r/opencodeCLI](https://reddit.com/r/opencodeCLI)** | Reddit community |
+| **[AINovaTools OpenCode Go Guide](https://ainovatools.com/zh/guides/opencode-go)** | Chinese guide to OpenCode Go plans, limits and setup |
 | **[OpenCode Topics](https://github.com/topics/opencode-skills)** | GitHub skill repositories |
 | **[skills.sh](https://skills.sh)** | Skill rankings and popularity |
 | **[skillsmp](https://skillsmp.io)** | Skills marketplace |
