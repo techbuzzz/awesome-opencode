@@ -232,6 +232,7 @@ Plugins are JavaScript/TypeScript modules that hook into OpenCode runtime events
 | **[Simple Memory](https://github.com/awesome-opencode/awesome-opencode)** | Git-based memory |
 | **[Dynamic Context Pruning](https://github.com/awesome-opencode/awesome-opencode)** | Optimize token usage automatically |
 | **[opencode-short-term-memory](https://github.com/awesome-opencode/awesome-opencode)** | Maintain user instructions throughout long sessions |
+| [ReMynd](https://remyndai.com) | Local photographic memory for your Mac and your AI agents. |
 
 ### Productivity & Notifications
 
