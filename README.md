@@ -896,6 +896,7 @@ Apply a theme in `tui.json` (same directory as `opencode.jsonc`):
 | **[OpenCode Topics](https://github.com/topics/opencode-skills)** | GitHub skill repositories |
 | **[skills.sh](https://skills.sh)** | Skill rankings and popularity |
 | **[skillsmp](https://skillsmp.io)** | Skills marketplace |
+| **[CodeNomad worktree guide](https://codenomad.neuralnomadsai.org/en/projects.html#select-create-worktree)** | Browse another Git worktree or move an OpenCode session and its subagents together |
 
 ### Related Awesome Lists
 
