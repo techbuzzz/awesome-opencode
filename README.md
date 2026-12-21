@@ -345,6 +345,7 @@ Model Context Protocol servers extend OpenCode with external tools and services.
 | **[Composio](https://composio.dev/mcp)** | 1000+ app integrations via single MCP gateway | Remote |
 | **[LiteLLM](https://github.com/BerriAI/litellm)** | Proxy for 143+ LLM providers | `npx -y opencode-litellm` |
 | **[Ejentum](https://github.com/awesome-opencode/awesome-opencode)** | Reasoning, code, anti-deception, and memory tools | - |
+| **[ACE Music MCP](https://github.com/AceDataCloud/AceMusicMCP)** | Create music from ideas or lyrics and recover outputs by task ID through a metered API | [OpenCode setup](https://docs.acedata.cloud/en/mcp/acemusic#opencode) |
 
 ---
 
