@@ -69,6 +69,8 @@ brew install opencode-ai/tap/opencode
 ### Quick Setup
 
 ```bash
+
+> **Browser tool:** Need to validate or merge global/project `opencode.json` / JSONC configs? Try the free browser-local [Alook OpenCode Config Generator](https://alook.ai/tools/opencode-config-generator) (zero login, zero upload).
 # Run in your project directory
 opencode
 
