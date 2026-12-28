@@ -229,6 +229,7 @@ Plugins are JavaScript/TypeScript modules that hook into OpenCode runtime events
 | **[Magic Context](https://github.com/awesome-opencode/awesome-opencode)** | Lossless context management with background compression |
 | **[Opencode Mem](https://github.com/awesome-opencode/awesome-opencode)** | Persistent memory with vector database |
 | **[oc-mnemoria](https://github.com/awesome-opencode/awesome-opencode)** | Persistent shared memory (hive mind) for agent teams |
+| **[QuoteMem](https://github.com/QuoteMem/QuoteMem)** | Recalls earlier decisions with source quotes from a local memory service. |
 | **[Simple Memory](https://github.com/awesome-opencode/awesome-opencode)** | Git-based memory |
 | **[Dynamic Context Pruning](https://github.com/awesome-opencode/awesome-opencode)** | Optimize token usage automatically |
 | **[opencode-short-term-memory](https://github.com/awesome-opencode/awesome-opencode)** | Maintain user instructions throughout long sessions |
