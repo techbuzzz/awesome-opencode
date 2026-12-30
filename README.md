@@ -257,6 +257,7 @@ Plugins are JavaScript/TypeScript modules that hook into OpenCode runtime events
 | **[OpenCodeRAG](https://github.com/awesome-opencode/awesome-opencode)** | Local-first RAG plugin for semantic code search |
 | **[Ralph Wiggum](https://github.com/awesome-opencode/awesome-opencode)** | Self-correcting agent loops |
 | **[Semantic Anchors](https://github.com/awesome-opencode/awesome-opencode)** | Runtime contract enforcement |
+| **[Swarmi](https://github.com/mxnr/opencode-swarmi)** | Reviewer robot fleet: 10 specialist reviewers gate changes before git commit |
 
 ### Security
 
