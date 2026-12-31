@@ -327,6 +327,7 @@ Model Context Protocol servers extend OpenCode with external tools and services.
 | **[Azure](https://github.com/microsoft/azure-mcp)** | Azure resource management | Custom |
 | **[Vercel](https://github.com/vercel/mcp-adapter)** | Vercel deployments, projects, domains | Remote |
 | **[Cloudflare](https://developers.cloudflare.com/mcp)** | Workers, KV, R2, D1, Tunnels | Remote |
+| **[Zipline](https://zipline.fast/docs/mcp)** | GitHub Actions job logs, reruns and costs on Zipline runners | Remote |
 
 ### Communication & Productivity
 
